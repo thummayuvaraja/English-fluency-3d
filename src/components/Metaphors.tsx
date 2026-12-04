@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { interpolate, spring } from 'remotion';
-import { RoundedBox, Float, MeshTransmissionMaterial } from '@react-three/drei';
+import { RoundedBox, Float } from '@react-three/drei';
 import { PALETTE } from '../theme';
 
 interface MetaphorProps {
@@ -68,16 +68,16 @@ export const HookMetaphor: React.FC<MetaphorProps> = ({ frame, fps, energy, segI
       <Float speed={2} rotationIntensity={0.4} floatIntensity={0.3}>
         <mesh position={[1.0, 1.35, 0.4]} rotation={[frame * 0.02, frame * 0.028, 0.3]} castShadow>
           <octahedronGeometry args={[0.48 + stepJump * 0.14, 0]} />
-          <MeshTransmissionMaterial
-            backside
-            resolution={256}
-            samples={2}
-            thickness={0.6}
-            chromaticAberration={0.08}
-            anisotropy={0.2}
-            ior={1.6}
+          <meshPhysicalMaterial
             color="#E8F4F0"
-            roughness={0.06}
+            metalness={0.15}
+            roughness={0.05}
+            clearcoat={1}
+            clearcoatRoughness={0.04}
+            ior={1.65}
+            reflectivity={1}
+            transparent
+            opacity={0.8}
           />
         </mesh>
       </Float>
@@ -96,15 +96,16 @@ export const AiRoleplayMetaphor: React.FC<MetaphorProps> = ({ fps, energy, local
       {/* Central refractive glass prism */}
       <mesh rotation={[0.35, frame * 0.02, 0.2]} castShadow>
         <cylinderGeometry args={[0.62, 0.62, 1.35, 3]} />
-        <MeshTransmissionMaterial
-          backside
-          resolution={256}
-          samples={2}
-          thickness={0.9}
-          chromaticAberration={0.12}
-          ior={1.75}
+        <meshPhysicalMaterial
           color="#FFFFFF"
+          metalness={0.12}
           roughness={0.04}
+          clearcoat={1}
+          clearcoatRoughness={0.03}
+          ior={1.75}
+          reflectivity={1}
+          transparent
+          opacity={0.78}
         />
       </mesh>
 
@@ -325,15 +326,16 @@ export const EnunciationFinaleMetaphor: React.FC<MetaphorProps> = ({ frame, fps,
       {/* Faceted Optical Glass Diamond */}
       <mesh rotation={[frame * 0.015, frame * 0.025, 0.25]} castShadow>
         <octahedronGeometry args={[0.92, 0]} />
-        <MeshTransmissionMaterial
-          backside
-          resolution={256}
-          samples={2}
-          thickness={1.1}
-          chromaticAberration={0.14}
-          ior={1.85}
+        <meshPhysicalMaterial
           color="#FFFFFF"
+          metalness={0.15}
           roughness={0.03}
+          clearcoat={1}
+          clearcoatRoughness={0.02}
+          ior={1.85}
+          reflectivity={1}
+          transparent
+          opacity={0.76}
         />
       </mesh>
 

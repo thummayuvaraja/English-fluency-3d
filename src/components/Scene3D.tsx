@@ -1,8 +1,7 @@
 import React, { useMemo } from 'react';
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
-import { ContactShadows, Environment, Lightformer } from '@react-three/drei';
-import { EffectComposer, Bloom } from '@react-three/postprocessing';
+import { Environment, Lightformer } from '@react-three/drei';
 import { noise3D } from '@remotion/noise';
 import { useThree } from '@react-three/fiber';
 import timeline from '../data/timeline.json';
@@ -175,21 +174,11 @@ export const Scene3D: React.FC = () => {
         )}
       </group>
 
-      {/* Studio floor contact shadow */}
-      <ContactShadows
-        position={[0, -2.05, 0]}
-        opacity={0.34}
-        scale={9}
-        blur={2.4}
-        far={4.5}
-        resolution={256}
-        frames={1}
-        color="#1C222B"
-      />
-
-      <EffectComposer multisampling={0}>
-        <Bloom luminanceThreshold={0.9} intensity={0.32} mipmapBlur />
-      </EffectComposer>
+      {/* Studio floor receiving crisp directional shadows */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -2.05, 0]} receiveShadow>
+        <planeGeometry args={[20, 20]} />
+        <shadowMaterial opacity={0.16} color="#1C222B" />
+      </mesh>
     </ThreeCanvas>
   );
 };
