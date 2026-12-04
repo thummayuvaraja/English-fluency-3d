@@ -1,0 +1,628 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2161,
+  "totalDurationSec": 36.02,
+  "segments": [
+    {
+      "id": 1,
+      "srcStartSec": 0,
+      "srcEndSec": 4.847,
+      "startFrom": 0,
+      "endAt": 291,
+      "destStartFrame": 0,
+      "durationInFrames": 291,
+      "text": "Want to improve your spoken English in the next 30 days? Do these two things,",
+      "words": [
+        {
+          "word": "Want",
+          "startFrame": 0,
+          "endFrame": 17
+        },
+        {
+          "word": "to",
+          "startFrame": 17,
+          "endFrame": 29
+        },
+        {
+          "word": "improve",
+          "startFrame": 29,
+          "endFrame": 61
+        },
+        {
+          "word": "your",
+          "startFrame": 61,
+          "endFrame": 75
+        },
+        {
+          "word": "spoken",
+          "startFrame": 75,
+          "endFrame": 101
+        },
+        {
+          "word": "English",
+          "startFrame": 101,
+          "endFrame": 143
+        },
+        {
+          "word": "in",
+          "startFrame": 143,
+          "endFrame": 153
+        },
+        {
+          "word": "the",
+          "startFrame": 153,
+          "endFrame": 171
+        },
+        {
+          "word": "next",
+          "startFrame": 171,
+          "endFrame": 182
+        },
+        {
+          "word": "30",
+          "startFrame": 182,
+          "endFrame": 193
+        },
+        {
+          "word": "days?",
+          "startFrame": 193,
+          "endFrame": 217
+        },
+        {
+          "word": "Do",
+          "startFrame": 217,
+          "endFrame": 234
+        },
+        {
+          "word": "these",
+          "startFrame": 234,
+          "endFrame": 261
+        },
+        {
+          "word": "two",
+          "startFrame": 261,
+          "endFrame": 275
+        },
+        {
+          "word": "things,",
+          "startFrame": 275,
+          "endFrame": 291
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "srcStartSec": 5.143,
+      "srcEndSec": 7.725,
+      "startFrom": 309,
+      "endAt": 464,
+      "destStartFrame": 291,
+      "durationInFrames": 155,
+      "text": "and watch yourself become 10x better.",
+      "words": [
+        {
+          "word": "and",
+          "startFrame": 291,
+          "endFrame": 302
+        },
+        {
+          "word": "watch",
+          "startFrame": 302,
+          "endFrame": 322
+        },
+        {
+          "word": "yourself",
+          "startFrame": 322,
+          "endFrame": 342
+        },
+        {
+          "word": "become",
+          "startFrame": 342,
+          "endFrame": 384
+        },
+        {
+          "word": "10x",
+          "startFrame": 384,
+          "endFrame": 410
+        },
+        {
+          "word": "better.",
+          "startFrame": 410,
+          "endFrame": 446
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "srcStartSec": 8.025,
+      "srcEndSec": 10.868,
+      "startFrom": 482,
+      "endAt": 652,
+      "destStartFrame": 446,
+      "durationInFrames": 171,
+      "text": "First, role-play real-world conversations",
+      "words": [
+        {
+          "word": "First,",
+          "startFrame": 446,
+          "endFrame": 457
+        },
+        {
+          "word": "role-play",
+          "startFrame": 457,
+          "endFrame": 525
+        },
+        {
+          "word": "real-world",
+          "startFrame": 525,
+          "endFrame": 545
+        },
+        {
+          "word": "conversations",
+          "startFrame": 545,
+          "endFrame": 617
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "srcStartSec": 11.139,
+      "srcEndSec": 13.9,
+      "startFrom": 668,
+      "endAt": 834,
+      "destStartFrame": 617,
+      "durationInFrames": 166,
+      "text": "with AI— like ChatGPT or Gemini.",
+      "words": [
+        {
+          "word": "with",
+          "startFrame": 617,
+          "endFrame": 633
+        },
+        {
+          "word": "AI—",
+          "startFrame": 633,
+          "endFrame": 653
+        },
+        {
+          "word": "like",
+          "startFrame": 653,
+          "endFrame": 691
+        },
+        {
+          "word": "ChatGPT",
+          "startFrame": 691,
+          "endFrame": 728
+        },
+        {
+          "word": "or",
+          "startFrame": 728,
+          "endFrame": 748
+        },
+        {
+          "word": "Gemini.",
+          "startFrame": 748,
+          "endFrame": 783
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "srcStartSec": 14.248,
+      "srcEndSec": 16.38,
+      "startFrom": 855,
+      "endAt": 983,
+      "destStartFrame": 783,
+      "durationInFrames": 128,
+      "text": "It trains your brain to think in English,",
+      "words": [
+        {
+          "word": "It",
+          "startFrame": 783,
+          "endFrame": 800
+        },
+        {
+          "word": "trains",
+          "startFrame": 800,
+          "endFrame": 812
+        },
+        {
+          "word": "your",
+          "startFrame": 812,
+          "endFrame": 822
+        },
+        {
+          "word": "brain",
+          "startFrame": 822,
+          "endFrame": 833
+        },
+        {
+          "word": "to",
+          "startFrame": 833,
+          "endFrame": 846
+        },
+        {
+          "word": "think",
+          "startFrame": 846,
+          "endFrame": 867
+        },
+        {
+          "word": "in",
+          "startFrame": 867,
+          "endFrame": 881
+        },
+        {
+          "word": "English,",
+          "startFrame": 881,
+          "endFrame": 911
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "srcStartSec": 16.69,
+      "srcEndSec": 20.603,
+      "startFrom": 1001,
+      "endAt": 1236,
+      "destStartFrame": 911,
+      "durationInFrames": 235,
+      "text": "and once you think in English, you automatically become fluent in English.",
+      "words": [
+        {
+          "word": "and",
+          "startFrame": 911,
+          "endFrame": 921
+        },
+        {
+          "word": "once",
+          "startFrame": 921,
+          "endFrame": 936
+        },
+        {
+          "word": "you",
+          "startFrame": 936,
+          "endFrame": 949
+        },
+        {
+          "word": "think",
+          "startFrame": 949,
+          "endFrame": 959
+        },
+        {
+          "word": "in",
+          "startFrame": 959,
+          "endFrame": 969
+        },
+        {
+          "word": "English,",
+          "startFrame": 969,
+          "endFrame": 986
+        },
+        {
+          "word": "you",
+          "startFrame": 986,
+          "endFrame": 1014
+        },
+        {
+          "word": "automatically",
+          "startFrame": 1014,
+          "endFrame": 1067
+        },
+        {
+          "word": "become",
+          "startFrame": 1067,
+          "endFrame": 1098
+        },
+        {
+          "word": "fluent",
+          "startFrame": 1098,
+          "endFrame": 1107
+        },
+        {
+          "word": "in",
+          "startFrame": 1107,
+          "endFrame": 1116
+        },
+        {
+          "word": "English.",
+          "startFrame": 1116,
+          "endFrame": 1146
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "srcStartSec": 20.875,
+      "srcEndSec": 22.225,
+      "startFrom": 1253,
+      "endAt": 1333,
+      "destStartFrame": 1146,
+      "durationInFrames": 81,
+      "text": "Second, do shadowing.",
+      "words": [
+        {
+          "word": "Second,",
+          "startFrame": 1146,
+          "endFrame": 1175
+        },
+        {
+          "word": "do",
+          "startFrame": 1175,
+          "endFrame": 1194
+        },
+        {
+          "word": "shadowing.",
+          "startFrame": 1194,
+          "endFrame": 1227
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "srcStartSec": 22.501,
+      "srcEndSec": 25.506,
+      "startFrom": 1350,
+      "endAt": 1530,
+      "destStartFrame": 1227,
+      "durationInFrames": 180,
+      "text": "Pick one video a day from an English creator on YouTube.",
+      "words": [
+        {
+          "word": "Pick",
+          "startFrame": 1227,
+          "endFrame": 1242
+        },
+        {
+          "word": "one",
+          "startFrame": 1242,
+          "endFrame": 1258
+        },
+        {
+          "word": "video",
+          "startFrame": 1258,
+          "endFrame": 1271
+        },
+        {
+          "word": "a",
+          "startFrame": 1271,
+          "endFrame": 1279
+        },
+        {
+          "word": "day",
+          "startFrame": 1279,
+          "endFrame": 1287
+        },
+        {
+          "word": "from",
+          "startFrame": 1287,
+          "endFrame": 1310
+        },
+        {
+          "word": "an",
+          "startFrame": 1310,
+          "endFrame": 1320
+        },
+        {
+          "word": "English",
+          "startFrame": 1320,
+          "endFrame": 1345
+        },
+        {
+          "word": "creator",
+          "startFrame": 1345,
+          "endFrame": 1364
+        },
+        {
+          "word": "on",
+          "startFrame": 1364,
+          "endFrame": 1378
+        },
+        {
+          "word": "YouTube.",
+          "startFrame": 1378,
+          "endFrame": 1407
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "srcStartSec": 25.881,
+      "srcEndSec": 27.949,
+      "startFrom": 1553,
+      "endAt": 1677,
+      "destStartFrame": 1407,
+      "durationInFrames": 124,
+      "text": "Repeat every line right after them,",
+      "words": [
+        {
+          "word": "Repeat",
+          "startFrame": 1407,
+          "endFrame": 1431
+        },
+        {
+          "word": "every",
+          "startFrame": 1431,
+          "endFrame": 1457
+        },
+        {
+          "word": "line",
+          "startFrame": 1457,
+          "endFrame": 1485
+        },
+        {
+          "word": "right",
+          "startFrame": 1485,
+          "endFrame": 1494
+        },
+        {
+          "word": "after",
+          "startFrame": 1494,
+          "endFrame": 1518
+        },
+        {
+          "word": "them,",
+          "startFrame": 1518,
+          "endFrame": 1531
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "srcStartSec": 28.216,
+      "srcEndSec": 29.411,
+      "startFrom": 1693,
+      "endAt": 1765,
+      "destStartFrame": 1531,
+      "durationInFrames": 72,
+      "text": "sentence by sentence.",
+      "words": [
+        {
+          "word": "sentence",
+          "startFrame": 1531,
+          "endFrame": 1556
+        },
+        {
+          "word": "by",
+          "startFrame": 1556,
+          "endFrame": 1569
+        },
+        {
+          "word": "sentence.",
+          "startFrame": 1569,
+          "endFrame": 1603
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "srcStartSec": 29.677,
+      "srcEndSec": 34.012,
+      "startFrom": 1781,
+      "endAt": 2041,
+      "destStartFrame": 1603,
+      "durationInFrames": 260,
+      "text": "When it ends, retell the whole thing from memory and record yourself.",
+      "words": [
+        {
+          "word": "When",
+          "startFrame": 1603,
+          "endFrame": 1615
+        },
+        {
+          "word": "it",
+          "startFrame": 1615,
+          "endFrame": 1633
+        },
+        {
+          "word": "ends,",
+          "startFrame": 1633,
+          "endFrame": 1640
+        },
+        {
+          "word": "retell",
+          "startFrame": 1640,
+          "endFrame": 1681
+        },
+        {
+          "word": "the",
+          "startFrame": 1681,
+          "endFrame": 1692
+        },
+        {
+          "word": "whole",
+          "startFrame": 1692,
+          "endFrame": 1716
+        },
+        {
+          "word": "thing",
+          "startFrame": 1716,
+          "endFrame": 1725
+        },
+        {
+          "word": "from",
+          "startFrame": 1725,
+          "endFrame": 1740
+        },
+        {
+          "word": "memory",
+          "startFrame": 1740,
+          "endFrame": 1784
+        },
+        {
+          "word": "and",
+          "startFrame": 1784,
+          "endFrame": 1808
+        },
+        {
+          "word": "record",
+          "startFrame": 1808,
+          "endFrame": 1833
+        },
+        {
+          "word": "yourself.",
+          "startFrame": 1833,
+          "endFrame": 1863
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "srcStartSec": 34.312,
+      "srcEndSec": 38.78,
+      "startFrom": 2059,
+      "endAt": 2327,
+      "destStartFrame": 1863,
+      "durationInFrames": 268,
+      "text": "That builds your vocabulary and sharpens your enunciation fast.",
+      "words": [
+        {
+          "word": "That",
+          "startFrame": 1863,
+          "endFrame": 1875
+        },
+        {
+          "word": "builds",
+          "startFrame": 1875,
+          "endFrame": 1888
+        },
+        {
+          "word": "your",
+          "startFrame": 1888,
+          "endFrame": 1904
+        },
+        {
+          "word": "vocabulary",
+          "startFrame": 1904,
+          "endFrame": 1977
+        },
+        {
+          "word": "and",
+          "startFrame": 1977,
+          "endFrame": 1993
+        },
+        {
+          "word": "sharpens",
+          "startFrame": 1993,
+          "endFrame": 2022
+        },
+        {
+          "word": "your",
+          "startFrame": 2022,
+          "endFrame": 2033
+        },
+        {
+          "word": "enunciation",
+          "startFrame": 2033,
+          "endFrame": 2109
+        },
+        {
+          "word": "fast.",
+          "startFrame": 2109,
+          "endFrame": 2131
+        }
+      ]
+    }
+  ]
+}
