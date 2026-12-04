@@ -70,7 +70,8 @@ export const HookMetaphor: React.FC<MetaphorProps> = ({ frame, fps, energy, segI
           <octahedronGeometry args={[0.48 + stepJump * 0.14, 0]} />
           <MeshTransmissionMaterial
             backside
-            samples={4}
+            resolution={256}
+            samples={2}
             thickness={0.6}
             chromaticAberration={0.08}
             anisotropy={0.2}
@@ -97,7 +98,8 @@ export const AiRoleplayMetaphor: React.FC<MetaphorProps> = ({ fps, energy, local
         <cylinderGeometry args={[0.62, 0.62, 1.35, 3]} />
         <MeshTransmissionMaterial
           backside
-          samples={4}
+          resolution={256}
+          samples={2}
           thickness={0.9}
           chromaticAberration={0.12}
           ior={1.75}
@@ -325,7 +327,8 @@ export const EnunciationFinaleMetaphor: React.FC<MetaphorProps> = ({ frame, fps,
         <octahedronGeometry args={[0.92, 0]} />
         <MeshTransmissionMaterial
           backside
-          samples={6}
+          resolution={256}
+          samples={2}
           thickness={1.1}
           chromaticAberration={0.14}
           ior={1.85}

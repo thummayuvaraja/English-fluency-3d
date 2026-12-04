@@ -103,7 +103,7 @@ export const Scene3D: React.FC = () => {
       width={width}
       height={height}
       shadows
-      dpr={[1, 2]}
+      dpr={1}
       camera={{ fov: 40, near: 0.1, far: 50, position: [0, 0.3, 5.6] }}
     >
       <color attach="background" args={[PALETTE.bgBase]} />
@@ -118,12 +118,12 @@ export const Scene3D: React.FC = () => {
         intensity={1.65}
         color="#FFF9EE"
         castShadow
-        shadow-mapSize-width={1024}
-        shadow-mapSize-height={1024}
+        shadow-mapSize-width={512}
+        shadow-mapSize-height={512}
       />
       <directionalLight position={[-4, 2, -3]} intensity={0.7} color="#D8EDE5" />
 
-      <Environment resolution={256}>
+      <Environment resolution={128}>
         <Lightformer
           form="rect"
           intensity={2.2}
@@ -182,10 +182,12 @@ export const Scene3D: React.FC = () => {
         scale={9}
         blur={2.4}
         far={4.5}
+        resolution={256}
+        frames={1}
         color="#1C222B"
       />
 
-      <EffectComposer>
+      <EffectComposer multisampling={0}>
         <Bloom luminanceThreshold={0.9} intensity={0.32} mipmapBlur />
       </EffectComposer>
     </ThreeCanvas>

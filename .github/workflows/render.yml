@@ -10,7 +10,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -28,7 +28,7 @@ jobs:
         run: npx remotion browser ensure
 
       - name: Render EnglishFluency3DReel (1080x1920 @ 60 FPS)
-        run: npx remotion render EnglishFluency3DReel out/english-fluency-reel.mp4 --gl=swangle --codec=h264
+        run: npx remotion render EnglishFluency3DReel out/english-fluency-reel.mp4 --gl=swangle --codec=h264 --concurrency=4
 
       - name: Upload rendered MP4 artifact
         uses: actions/upload-artifact@v4
